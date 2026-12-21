@@ -13,8 +13,10 @@
   <img src="https://img.shields.io/github/stars/TharukRenuja?label=Stars" alt="Total Stars">
 </p>
 
+[![committers.top badge](https://user-badge.committers.top/sri_lanka_private/tharukrenuja.svg)](https://user-badge.committers.top/sri_lanka_private/tharukrenuja)
+
 ### About Me
-I'm a student and self taught UI/UX Designer, Web & Mobile App Developer. I've always been drawn to the space where design meets code basically, I'm obsessed with how things look and, more importantly, how they work. I'm currently focused on sharpening my skills in web & mobile app development and creating digital experiences that actually feel good to use.
+I'm a student and a self taught UI/UX Designer, Web & Mobile App Developer. I've always been drawn to the space where design meets code basically, I'm obsessed with how things look and, more importantly, how they work. I'm currently focused on sharpening my skills in web & desktop app development and creating digital experiences that actually feel good to use.
 
 ---
 
@@ -63,7 +65,7 @@ I'm a student and self taught UI/UX Designer, Web & Mobile App Developer. I've a
 </h3>
 
 <p align="left">
-  <a href="https://www.tharuk.pro" target="blank"><img src="https://img.shields.io/badge/Website-FFD700?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.tharuk.dev" target="blank"><img src="https://img.shields.io/badge/Website-FFD700?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://telegram.me/TharukRenuja" target="blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://line.me/ti/p/4qaWsf2UKx" target="blank"><img src="https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white" alt="Line" /></a>
   <a href="https://www.reddit.com/user/TharukRenuja" target="blank"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
